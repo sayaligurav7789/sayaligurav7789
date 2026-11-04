@@ -65,17 +65,20 @@
 
 - **AI / ML:** `Machine Learning` `RAG` `OpenCV` `TensorFlow` `YOLO`
 
-- **Blockchain:** `Web3` `Ethereum` `Smart Contracts` `MetaMask`
+- **Databases & Caching:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Firebase` `VectorDB`
 
-- **Databases:** `MySQL` `MongoDB` `Firebase` `VectorDB`
+- **DevOps & CI/CD:** `Docker` `GitHub Actions`
+
+- **Blockchain:** `Web3` `Ethereum` `Smart Contracts` `MetaMask`
 
 - **AR / VR:** `Unity` `C#` `AR` `VR`
 
 - **Tools:** `Git` `GitHub` `Linux` `VS Code` `Postman`
+
 ---
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,solidity,html,css,react,nextjs,nodejs,express,tailwind,vite,mysql,mongodb,firebase,azure,tensorflow,opencv,unity,git,github,linux,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,solidity,html,css,react,nextjs,nodejs,express,tailwind,vite,postgres,mysql,mongodb,redis,firebase,docker,githubactions,azure,tensorflow,opencv,unity,git,github,linux,vscode,postman" />
 </p>
 
 ---
