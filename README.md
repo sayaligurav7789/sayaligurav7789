@@ -153,6 +153,19 @@
 
 ---
 
+## 💼 Experience
+
+### Full Stack Developer Intern 
+*Softcadd Technologies, Pune*
+
+- Contributing to 2 production web platforms through responsive UI development and full-stack feature implementation.
+- Building RESTful APIs, backend logic, and database-driven workflows for scalable applications.
+- Developing reusable components and modular architecture while debugging and optimizing application performance.
+
+---
+
+---
+
 ## 📊 GitHub Stats
 
 <table width="100%">
