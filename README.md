@@ -85,6 +85,32 @@
 
 ## 🚀 Projects
 
+### 🔹 DevFlow – Collaborative Project Management Platform
+**Oct 2026 – Nov 2026**  
+*React, Node.js, Express.js, PostgreSQL, Redis, Docker, AWS S3, RAG, GitHub Actions*
+
+[![GitHub](https://img.shields.io/badge/GitHub_Repo-000000?style=for-the-badge&logo=github&logoColor=white)](YOUR_DEVFLOW_REPOSITORY_LINK)
+
+- Built a multi-tenant project management platform with 8+ modules, including tasks, Kanban, dashboards, and collaboration, alongside a Gemini-powered AI assistant using RAG.
+- Implemented Redis cache-aside caching with TTL, version-based invalidation, and circuit-breaker fallback to PostgreSQL; integrated AWS S3 presigned URLs for direct browser uploads.
+- Secured APIs with session authentication, 3-tier RBAC, CSRF protection, rate limiting, and GitHub/Slack OAuth, preventing cross-workspace data access and injection attacks.
+- Verified application reliability through 230+ automated tests integrated with GitHub Actions CI.
+
+---
+
+### 🔹 Socratic – AI-Based Learning Evaluation System  
+**Mar 2026 – Apr 2026**  
+*Next.js, Node.js, MongoDB, Groq (LLaMA), Gemini API, Clerk, Tailwind CSS*
+
+[![GitHub](https://img.shields.io/badge/GitHub_Repo-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sayaligurav7789/Socratic.git)
+
+- Built an AI-powered Socratic learning platform where users teach an AI student to improve concept retention and active learning.  
+- Developed a misconception detection engine with real-time feedback and blind-spot tracking, reducing conceptual errors by 60%.  
+- Implemented dual-layer radar analysis for theoretical and practical understanding evaluation with source-authenticated corrections.  
+- Designed a metadata-driven evaluation pipeline to convert learning conversations into measurable performance insights.
+
+---
+
 ### 🔹 Neural Torrent – Decentralized AI Dataset Exchange & Reputation Ledger System  
 **Apr 2026 – Present**  
 *React, Node.js, Express.js, Solidity, Ethereum, WebTorrent, MetaMask, Uniswap API*
@@ -108,19 +134,6 @@
 - Implemented quizzes, practice modules, and structured notes, increasing topic coverage and improving interview readiness by 40%.  
 - Integrated an AI-powered assistant for algorithm explanations, reducing manual doubt-resolution time by 60%.  
 - Optimized UI animations and rendering performance, reducing perceived page load time by 40%.
-
----
-
-### 🔹 Socratic – AI-Based Learning Evaluation System  
-**Mar 2026 – Apr 2026**  
-*Next.js, Node.js, MongoDB, Groq (LLaMA), Gemini API, Clerk, Tailwind CSS*
-
-[![GitHub](https://img.shields.io/badge/GitHub_Repo-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sayaligurav7789/Socratic.git)
-
-- Built an AI-powered Socratic learning platform where users teach an AI student to improve concept retention and active learning.  
-- Developed a misconception detection engine with real-time feedback and blind-spot tracking, reducing conceptual errors by 60%.  
-- Implemented dual-layer radar analysis for theoretical and practical understanding evaluation with source-authenticated corrections.  
-- Designed a metadata-driven evaluation pipeline to convert learning conversations into measurable performance insights.
 
 ---
 
