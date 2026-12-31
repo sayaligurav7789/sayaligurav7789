@@ -57,23 +57,25 @@
 
 ## 🛠 Tech Stack
 
-- **Languages:** `C` `C++` `Java` `JavaScript` `Python` `SQL` `Solidity`
+- **Programming Languages:** `C` `C++` `Java` `JavaScript` `TypeScript` `Python` `SQL` `Solidity`
 
-- **Frontend:** `React.js` `Next.js` `Tailwind CSS` `Vite` `Framer Motion`
+- **CS Fundamentals:** `Data Structures & Algorithms` `OOP` `Operating Systems` `DBMS` `Computer Networks` `System Design`
 
-- **Backend:** `Node.js` `Express.js` `REST APIs`
+- **Frontend:** `React.js` `Next.js` `Tailwind CSS` `HTML` `CSS` `Vite` `Framer Motion`
 
-- **AI / ML:** `Machine Learning` `RAG` `OpenCV` `TensorFlow` `YOLO`
+- **Backend:** `Node.js` `Express.js` `REST APIs` `RBAC`
 
-- **Databases & Caching:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Firebase` `VectorDB`
+- **AI / ML:** `Machine Learning` `LLM Integration` `RAG` `Generative AI` `Prompt Engineering` `OpenCV` `TensorFlow` `YOLO`
 
-- **DevOps & CI/CD:** `Docker` `GitHub Actions`
+- **Databases & Caching:** `PostgreSQL` `MySQL` `MongoDB` `Redis` `Firebase` `Vector Databases`
 
-- **Blockchain:** `Web3` `Ethereum` `Smart Contracts` `MetaMask`
+- **Cloud & DevOps:** `AWS (S3, IAM)` `Docker` `GitHub Actions (CI/CD)` `Linux`
 
-- **AR / VR:** `Unity` `C#` `AR` `VR`
+- **Blockchain & Web3:** `Web3` `Ethereum` `Smart Contracts` `MetaMask`
 
-- **Tools:** `Git` `GitHub` `Linux` `VS Code` `Postman`
+- **AR / VR:** `Unity` `C#` `Augmented Reality` `Virtual Reality`
+
+- **Engineering Practices & Tools:** `SDLC` `Agile` `Scrum` `Jira` `Git` `GitHub` `Postman` `API Testing` `Debugging` `Clean & Modular Code` 
 
 ---
 
