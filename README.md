@@ -79,8 +79,8 @@
 
 ---
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,solidity,html,css,react,nextjs,nodejs,express,tailwind,vite,postgres,mysql,mongodb,redis,firebase,docker,githubactions,azure,tensorflow,opencv,unity,git,github,linux,vscode,postman" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,python,solidity,html,css,react,nextjs,nodejs,express,tailwind,vite,postgres,mysql,mongodb,redis,firebase,docker,githubactions,aws,tensorflow,opencv,unity,git,github,linux,vscode,postman,jira&perline=16" />
 </p>
 
 ---
